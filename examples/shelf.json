@@ -1,0 +1,7 @@
+{
+  "id": "sample-shelf",
+  "layers": [],
+  "objects": [],
+  "schema": "generate2dmap.map_bundle.v2",
+  "world": {"width": 8, "height": 4}
+}
